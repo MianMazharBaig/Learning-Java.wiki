@@ -1,4 +1,4 @@
- What is an object?
+ = What is an object?
 Definition: An object is a software bundle of variables and related methods. As the name object-oriented implies, objects are key to understanding object-oriented technology. We can look around, and see many examples of real-world objects: our dog, our desk, our television set, our bicycle. These real-world objects share two characteristics: they all have state and they all have behavior. For example, dogs have state (name, color, breed, hungry) and dogs have behavior (barking, fetching, and slobbering on your newly cleaned slacks). Bicycles have state (current gear, current pedal cadence, two wheels, number of gears)  
 
  What is a class?
